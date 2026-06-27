@@ -1,0 +1,45 @@
+{
+  "Instagram": "@usblink",
+  "Telegram": "@usblink_support",
+  "Phone": "+98 912 000 0000",
+  "Website": "",
+  "SupportEmail": "",
+  "LatestVersion": "1.0.0",
+  "HasUpdate": false,
+  "UpdateMessage": "",
+  "UpdateUrl": "",
+  "AnnouncementEN": "",
+  "AnnouncementFA": "",
+  "Prices": [
+    {
+      "Name": "Free",
+      "Price": 0,
+      "DeviceLimit": 1,
+      "Description": "Always free, 1 device"
+    },
+    {
+      "Name": "Pro",
+      "Price": 29,
+      "DeviceLimit": 5,
+      "Description": "5 devices, all features"
+    },
+    {
+      "Name": "Professional",
+      "Price": 59,
+      "DeviceLimit": 999,
+      "Description": "Unlimited devices"
+    },
+    {
+      "Name": "Business",
+      "Price": 99,
+      "DeviceLimit": 999,
+      "Description": "Unlimited + Priority support"
+    },
+    {
+      "Name": "Enterprise",
+      "Price": 149,
+      "DeviceLimit": 9999,
+      "Description": "All features, VIP support"
+    }
+  ]
+}
